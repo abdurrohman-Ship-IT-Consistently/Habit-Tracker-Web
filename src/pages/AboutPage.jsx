@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 
 const CREATOR_NAME = "Abdurrohman";
+const CREATOR_URL =
+  "https://abdurrohman-ship-it-consistently.github.io/abdurrohman-dev/#projects/umum";
 
 export function AboutPage() {
   return (
@@ -24,7 +26,14 @@ export function AboutPage() {
         <p className="font-semibold text-slate-900">Informasi Pembuat & Proyek</p>
         <p className="mt-1">
           Dibuat oleh{" "}
-          <strong className="font-bold text-teal-600">{CREATOR_NAME}</strong>{" "}
+          <a
+            href={CREATOR_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-teal-600 transition-colors duration-200 hover:text-yellow-500"
+          >
+            {CREATOR_NAME}
+          </a>{" "}
           — Proyek individu React Vibe Coding Challenge (React + Vite, Tailwind CSS,
           React Router DOM, Chart.js).
         </p>
